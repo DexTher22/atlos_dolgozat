@@ -1,3 +1,13 @@
+/*
+* File: App.java
+* Author: Magyar Márk
+* Copyright: 2026, Magyar Márk
+* Group: Szoft I/N
+* Date: 2026-04-28
+* Github: https://github.com/DexTher22/atlos_dolgozat
+* Licenc: MIT
+*/
+
 package com.example;
 
 import javafx.application.Application;
@@ -17,7 +27,7 @@ public class App extends Application {
 
     @Override
     public void start(Stage stage) throws IOException {
-        scene = new Scene(loadFXML("primary"), 640, 480);
+        scene = new Scene(loadFXML("mainScene"), 640, 480);
         stage.setScene(scene);
         stage.show();
     }
